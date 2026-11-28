@@ -25,8 +25,22 @@ TROCAS = [
     (r"\bguilhermopress\b", "@guilhermopressi"),
     (r"\bcheck-out\b", "checkout"),
     (r"\bmeta\b(?! de custo)", "Meta"),
+    # YT02
+    (r"\bCláudia\b", "Claude"),
+    (r"\ba cloud\b", "o Claude"),
+    (r"\bSlow Ticket\b", "low ticket"),
+    (r"\bMonjaro\b", "Mounjaro"),
+    (r"\bmonjaro\b", "Mounjaro"),
+    (r"Seguimente, nicha", "Segmente, niche"),
+    (r"\bentregados\b", "entregáveis"),
+    (r"\blow-tickets\b", "low ticket"),
 ]
 
+ALERTAS_YT02 = [
+    (15.3, "fala '159 mil de faturamento'; a tela mostra R$ 259.522,39 (e 259 - 107 = 152 de lucro, como falado). Confirmar com o dono."),
+    (383.9, "merchan da mentoria 6:23,9-7:06,7: não usar em corte."),
+    (1090.5, "CTA/merchan final a partir de 18:10: não usar em corte."),
+]
 ALERTAS = [
     (167.0, "fala '13,26' de custo por visualização de página; a tela mostra R$ 3,26 (campanha AD25-33). "
             "Na tela usar R$ 3,26; evitar esse trecho de fala como gancho."),
@@ -58,7 +72,7 @@ def main():
     (WORK / "transcricao_revisada.json").write_text(json.dumps(d, ensure_ascii=False, indent=1))
     (WORK / "transcricao_revisada.txt").write_text("\n".join(lines))
     md = ["# Revisão da transcrição", "", "## Alertas (número fala x tela)", ""]
-    md += [f"- {t:.0f}s: {a}" for t, a in ALERTAS if a]
+    md += [f"- {t:.0f}s: {a}" for t, a in (ALERTAS_YT02 if WORK.name == "YT02" else ALERTAS) if a]
     md += ["", f"## Trocas de termo ({len(log)} segmentos)", ""]
     md += [f"- {t:.1f}s: `{a}` -> `{b}`" for t, (a, b) in log.items()]
     (WORK / "revisao.md").write_text("\n".join(md) + "\n")
