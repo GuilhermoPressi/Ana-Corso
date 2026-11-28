@@ -8,7 +8,8 @@ import json
 import re
 from pathlib import Path
 
-WORK = Path(__file__).resolve().parent.parent / "trabalho"
+import sys
+WORK = Path(__file__).resolve().parent.parent / "trabalho" / (sys.argv[1] if len(sys.argv) > 1 else "YT01")
 
 # termo errado (regex, por palavra) -> grafia correta
 TROCAS = [

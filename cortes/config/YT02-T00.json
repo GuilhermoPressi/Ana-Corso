@@ -1,0 +1,8 @@
+{
+  "id": "YT02-T00", "arquivo": "YT02-T00_teste", "fonte": "brutos/YT02.mp4", "tipo": "teste", "rank": 0, "nota": 0,
+  "segmentos": [{"de": 125.0, "ate": 135.0, "papel": "unico"}],
+  "camera": [{"t": 0, "roi": [1700, 950, 1500, 760], "ease": 0}],
+  "insercoes": [{"de": 129.0, "ate": 132.0, "tela_t": 10.0, "modo": "parado", "camera": [{"t": 0, "roi": [700, 1100, 1700, 300], "ease": 0}]}],
+  "headline": "4 coisas que eu NÃO faço para ter ROI ACIMA de 2 no LOW TICKET",
+  "gancho_texto": "", "gancho_falado": "", "destaques": [], "legenda_post": "", "cta": "nenhum"
+}

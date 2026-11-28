@@ -121,7 +121,7 @@ def main(src, box4k):
         contagem[e] = contagem.get(e, 0) + 1
     out = {"fonte": src, "resolucao": [W, H], "passo_s": STEP, "caixa_pip": box4k, "contagem": contagem,
            "intervalos": intervalos, "amostras": samples}
-    (WORK / "webcam.json").write_text(json.dumps(out, indent=1))
+    (WORK / Path(src).stem / "webcam.json").write_text(json.dumps(out, indent=1))
     print("caixa PiP (x,y,w,h):", box4k, "| amostras por estado:", contagem)
     for iv in intervalos:
         print(f"  {iv['inicio']:7.1f}s - {iv['fim']:7.1f}s  {iv['estado']}")

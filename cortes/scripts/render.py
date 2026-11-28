@@ -29,6 +29,7 @@ ROOT = Path(__file__).resolve().parent.parent
 WORK = ROOT / "trabalho"
 FONTS = ROOT / "assets" / "fonts"
 SRC_W, SRC_H = 3840, 2160
+VID = WORK  # pasta de trabalho do vídeo atual (trabalho/<YTxx>), definida em load_cfg
 
 
 # ---------------------------------------------------------------- config
@@ -42,7 +43,14 @@ def deep_merge(a, b):
 def load_cfg(path):
     cfg = json.loads(Path(path).read_text())
     est = json.loads((ROOT / "config" / "_estilo.json").read_text())
+    est_v = ROOT / "config" / f"_estilo_{Path(cfg['fonte']).stem}.json"
+    if est_v.exists():
+        est = deep_merge(est, json.loads(est_v.read_text()))
+    if cfg.get("formato") == "horizontal":
+        est = deep_merge(est, est.get("horizontal", {}))
     cfg["E"] = deep_merge(est, cfg.get("estilo", {}))
+    global VID
+    VID = WORK / Path(cfg["fonte"]).stem
     return cfg
 
 
@@ -52,7 +60,7 @@ def h(obj):
 
 # ---------------------------------------------------------------- palavras
 def load_words():
-    d = json.loads((WORK / "transcricao_revisada.json").read_text())
+    d = json.loads((VID / "transcricao_revisada.json").read_text())
     raw = [w for s in d["segments"] for w in s["words"]]
     # junta tokens que o whisper separa: "R" "$" -> "R$", "50" "%" -> "50%", "2" ".39" -> "2.39"
     words = []
@@ -75,7 +83,7 @@ def energia():
     """Envelope de energia (dBFS a cada 10 ms) do áudio original, gerado na Etapa 1."""
     global _ENERGIA
     if _ENERGIA is None:
-        _ENERGIA = np.load(WORK / "energia_10ms.npy")
+        _ENERGIA = np.load(VID / "energia_10ms.npy")
     return _ENERGIA
 
 
@@ -298,7 +306,7 @@ def build_ass(cfg, pieces, words, total, cache):
         anim = r"{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}"
         lines.append(f"Dialogue: 1,{ass_time(s)},{ass_time(e)},Cap,,0,0,0,,{{\\pos({W // 2},{pos_y})}}{anim}{' '.join(parts)}")
     # gancho: [palavras] em destaque; quebra em 2 linhas se longo
-    g = cfg.get("gancho_texto", "")
+    g = "" if cfg.get("headline") else cfg.get("gancho_texto", "")
     if g:
         gtxt = re.sub(r"\[([^\]]+)\]", lambda m: f"{{\\c{ass_color(G['destaque'])}}}{m.group(1)}{{\\r}}", g)
         plain = re.sub(r"\[|\]", "", g)
@@ -374,8 +382,10 @@ class Compositor:
         bx, by, bw, bh = wc["fonte_caixa"]
         side = wc["lado_fonte"]
         cxw = wc.get("centro_x_fonte")
+        if cxw is None and not (VID / "webcam.json").exists():
+            cxw = bx + bw / 2
         if cxw is None:
-            wj = json.loads((WORK / "webcam.json").read_text())
+            wj = json.loads((VID / "webcam.json").read_text())
             cxw = float(np.median([s["rosto"][0] + s["rosto"][2] / 2 for s in wj["amostras"] if s.get("rosto")]))
         x0 = int(round(min(max(cxw - side / 2, bx), bx + bw - side)))
         self.cam_src = (x0, by + (bh - side) // 2, side)
@@ -400,6 +410,85 @@ class Compositor:
         sh = cv2.GaussianBlur(sh, (0, 0), wc["sombra_blur"] / 2) * wc["sombra_alpha"]
         self.sh, self.sh_pad = sh[..., None], pad
         self.overlay = self._arroba() if self.E["arroba"].get("ativo", True) else None
+        self.horizontal = self.W > self.H
+        self.headline = self._headline() if cfg.get("headline") else None
+        # vídeos em que a webcam alterna tela cheia / quadradinho (trabalho/<YT>/rosto.json)
+        self.rosto = None
+        if E.get("layout_rosto") and (VID / "rosto.json").exists():
+            am = json.loads((VID / "rosto.json").read_text())["amostras"]
+            est = [a["estado"] for a in am]
+            for i in range(len(est)):  # 'sem_rosto' herda o estado vizinho mais próximo
+                if est[i] == "sem_rosto":
+                    j = next((k for d in range(1, 30) for k in (i - d, i + d) if 0 <= k < len(est) and est[k] != "sem_rosto"), None)
+                    est[i] = est[j] if j is not None else "cheia"
+            cx = np.array([a["rosto"][0] + a["rosto"][2] / 2 if a.get("rosto") and a["estado"] == "cheia" else np.nan for a in am])
+            cy = np.array([a["rosto"][1] + a["rosto"][3] / 2 if a.get("rosto") and a["estado"] == "cheia" else np.nan for a in am])
+            fh = np.array([a["rosto"][3] if a.get("rosto") and a["estado"] == "cheia" else np.nan for a in am])
+            def suav(v, k=7):
+                v = v.copy()
+                ok = ~np.isnan(v)
+                v[~ok] = np.interp(np.flatnonzero(~ok), np.flatnonzero(ok), v[ok]) if ok.any() else 1920
+                return np.array([np.median(v[max(0, i - k):i + k + 1]) for i in range(len(v))])
+            self.rosto = {"estado": est, "cx": suav(cx), "cy": suav(cy), "fh": suav(fh)}
+
+    def estado(self, t):
+        if self.rosto is None:
+            return "pip"
+        i = int(min(max(t, 0), len(self.rosto["estado"]) - 1))
+        return self.rosto["estado"][i]
+
+    def rosto_em(self, t):
+        r = self.rosto
+        x = min(max(t, 0), len(r["cx"]) - 1)
+        i, fr = int(x), x - int(x)
+        j = min(i + 1, len(r["cx"]) - 1)
+        return tuple(r[k][i] * (1 - fr) + r[k][j] * fr for k in ("cx", "cy", "fh"))
+
+    def pip_caixa(self, t):
+        for c in self.E.get("pip_caixas", []):
+            if c["de"] <= t < c["ate"]:
+                return c["caixa"]
+        return None
+
+    def _headline(self):
+        """Faixa vermelha com texto branco (padrão dos reels do @guilhermopressi)."""
+        Hs = self.E["headline"]
+        txt = self.cfg["headline"]
+        f = ImageFont.truetype(str(FONTS / Hs["fonte"]), Hs["tamanho"])
+        d = ImageDraw.Draw(Image.new("RGB", (10, 10)))
+        maxw = Hs["largura"] - 2 * Hs["pad_x"]
+        lines = []
+        for par in txt.split("\n"):
+            cur = ""
+            for w in par.split():
+                t = (cur + " " + w).strip()
+                if d.textlength(t, font=f) <= maxw or not cur:
+                    cur = t
+                else:
+                    lines.append(cur)
+                    cur = w
+            lines.append(cur)
+        asc, desc = f.getmetrics()
+        lh = int((asc + desc) * Hs["entrelinha"])
+        bw = Hs["largura"] if Hs.get("largura_fixa", True) else int(max(d.textlength(l, font=f) for l in lines) + 2 * Hs["pad_x"])
+        bh = lh * len(lines) + 2 * Hs["pad_y"] - int((asc + desc) * (Hs["entrelinha"] - 1))
+        img = Image.new("RGBA", (bw, bh), tuple(int(Hs["cor_caixa"][i:i + 2], 16) for i in (1, 3, 5)) + (int(255 * Hs["alpha_caixa"]),))
+        dr = ImageDraw.Draw(img)
+        for k, l in enumerate(lines):
+            tw = dr.textlength(l, font=f)
+            dr.text(((bw - tw) / 2, Hs["pad_y"] + k * lh), l, font=f, fill=(255, 255, 255, 255))
+        arr = np.array(img).astype(np.float32)
+        x0 = (self.W - bw) // 2
+        y0 = Hs["y_topo"]
+        self.headline_box = (x0, y0, bw, bh, len(lines))
+        return (x0, y0, arr[..., 2::-1].copy(), arr[..., 3:] / 255)
+
+    def _sobrepor(self, out, ov):
+        ox, oy, rgb, al = ov
+        hh, ww = rgb.shape[:2]
+        reg = out[oy:oy + hh, ox:ox + ww].astype(np.float32)
+        out[oy:oy + hh, ox:ox + ww] = (reg * (1 - al) + rgb * al).astype(np.uint8)
+        return out
 
     def _arroba(self):
         a = self.E["arroba"]
@@ -435,29 +524,51 @@ class Compositor:
         rgba = arr[y0:y1, x0:x1]
         return (x0, y0, rgba[..., 2::-1].copy(), (rgba[..., 3:] / 255))
 
-    def compose(self, frame, cam_params, t_src, cam_frame=None):
-        """frame = tela (pode ser um quadro congelado); cam_frame = quadro ao vivo para a webcam."""
+    def _borrar(self, frame, t_src, x0=0, y0=0, x1=SRC_W, y1=SRC_H):
+        boxes = [b for b in self.E["borrar_padrao"] + self.cfg.get("borrar", [])
+                 if (b.get("de") is None or b["de"] <= t_src <= b.get("ate", 1e9))
+                 and b["x"] < x1 and b["x"] + b["w"] > x0 and b["y"] < y1 and b["y"] + b["h"] > y0]
+        if not boxes:
+            return frame
+        f = frame.copy()
+        for b in boxes:
+            x, y, w, hh = b["x"], b["y"], b["w"], b["h"]
+            reg = f[y:y + hh, x:x + w]
+            small = cv2.resize(reg, (max(1, w // 24), max(1, hh // 24)), interpolation=cv2.INTER_AREA)
+            f[y:y + hh, x:x + w] = cv2.GaussianBlur(cv2.resize(small, (w, hh), interpolation=cv2.INTER_LINEAR), (0, 0), 6)
+        return f
+
+    def compose(self, frame, cam_params, t_src, cam_frame=None, t_live=None):
+        """frame = tela (pode ser congelada/inserção); cam_frame = quadro ao vivo (webcam); t_live = tempo do quadro ao vivo."""
         cam_frame = frame if cam_frame is None else cam_frame
+        t_live = t_src if t_live is None else t_live
         E = self.E
-        cx, cy, s = cam_params
         W, H = self.W, self.H
+        if self.horizontal:  # quadro inteiro 16:9, sem quadrado (o PiP original fica)
+            out = cv2.resize(self._borrar(frame, t_src), (W, H), interpolation=cv2.INTER_AREA)
+            return self._sobrepor(out, self.headline) if self.headline else out
+        modo_rosto = self.rosto is not None and self.estado(t_live) == "cheia" and abs(t_src - t_live) < 1e-3
+        if modo_rosto:  # você em tela cheia: recorte vertical acompanhando o rosto, sem quadrado
+            fx, fy, fh = self.rosto_em(t_live)
+            R = E["rosto_vertical"]
+            s = R["s"]
+            y0 = min(max(R["y_topo_fonte"], 0), SRC_H - H * s)
+            cam_params = (min(max(fx, W / 2 * s), SRC_W - W / 2 * s), y0 + self.cy_out * s, s)
+        cx, cy, s = cam_params
         x_src0, y_src0 = cx - W / 2 * s, cy - self.cy_out * s
         x_src1, y_src1 = x_src0 + W * s, y_src0 + H * s
-        f = frame
-        pm = E["pip_mascara"]
-        need_pip = x_src1 > pm["x0"] and y_src0 < pm["y1"] and y_src1 > pm["y0"]
-        boxes = [b for b in E["borrar_padrao"] + self.cfg.get("borrar", [])
-                 if (b.get("de") is None or b["de"] <= t_src <= b.get("ate", 1e9))
-                 and b["x"] < x_src1 and b["x"] + b["w"] > x_src0 and b["y"] < y_src1 and b["y"] + b["h"] > y_src0]
-        if need_pip or boxes:
-            f = frame.copy()
-            if need_pip:
+        f = self._borrar(frame, t_src, x_src0, y_src0, x_src1, y_src1)
+        if not modo_rosto:
+            cx_ = self.pip_caixa(t_src) if self.rosto is not None else None
+            if cx_ is not None and self.estado(t_src) == "pip":
+                pm = {"x0": cx_[0] - 4, "y0": cx_[1] - 4, "y1": cx_[1] + cx_[3] + 4}
+            elif self.rosto is not None:
+                pm = None
+            else:
+                pm = E["pip_mascara"]
+            if pm and x_src1 > pm["x0"] and y_src0 < pm["y1"] and y_src1 > pm["y0"]:
+                f = f.copy() if f is frame else f
                 f[pm["y0"]:pm["y1"], pm["x0"]:] = f[pm["y0"]:pm["y1"], pm["x0"] - 3:pm["x0"] - 2]
-            for b in boxes:
-                x, y, w, hh = b["x"], b["y"], b["w"], b["h"]
-                reg = f[y:y + hh, x:x + w]
-                small = cv2.resize(reg, (max(1, w // 24), max(1, hh // 24)), interpolation=cv2.INTER_AREA)
-                f[y:y + hh, x:x + w] = cv2.GaussianBlur(cv2.resize(small, (w, hh), interpolation=cv2.INTER_LINEAR), (0, 0), 6)
         # recorte da ROI com subpixel (câmera suave): mapeia fonte -> saída
         M = np.array([[1 / s, 0, -x_src0 / s], [0, 1 / s, -y_src0 / s]], np.float32)
         # recorta só a região necessária (+margem) antes do warp, para economizar
@@ -488,8 +599,21 @@ class Compositor:
             b1 = min(H, t1 + fe)
             k = np.linspace(1, 0, b1 - t1, dtype=np.float32)[:, None, None]
             out[t1:b1] = (out[t1:b1].astype(np.float32) * (1 - k) + dark * k).astype(np.uint8)
+        if modo_rosto:
+            return self._sobrepor(out, self.headline) if self.headline else out
         # webcam quadrada com sombra, cantos arredondados e borda
         x0, y0, side = self.cam_src
+        if self.rosto is not None:
+            if self.estado(t_live) == "pip" and self.pip_caixa(t_live):
+                bx, by, bw, bh = self.pip_caixa(t_live)
+                side = bh
+                y0 = by
+                x0 = int(min(max(bx + bw / 2 - side / 2, bx), bx + bw - side))
+            else:  # webcam em tela cheia no original: quadrado recortado em volta do rosto
+                fx, fy, fh = self.rosto_em(t_live)
+                side = int(min(SRC_H, fh * self.E["rosto_vertical"].get("quadrado_x_rosto", 2.4)))
+                x0 = int(min(max(fx - side / 2, 0), SRC_W - side))
+                y0 = int(min(max(fy - side * 0.42, 0), SRC_H - side))
         cam = cv2.resize(cam_frame[y0:y0 + side, x0:x0 + side], (self.cam_S, self.cam_S), interpolation=cv2.INTER_AREA)
         cxo, cyo, S, p = self.cam_x, self.cam_y, self.cam_S, self.sh_pad
         ya, yb, xa, xb = cyo - p, cyo + S + p, cxo - p, cxo + S + p
@@ -500,6 +624,8 @@ class Compositor:
         comp = reg * (1 - self.cam_mask) + cam.astype(np.float32) * self.cam_mask
         comp = comp * (1 - self.cam_border) + 255 * self.cam_border
         out[cyo:cyo + S, cxo:cxo + S] = comp.astype(np.uint8)
+        if self.headline:
+            out = self._sobrepor(out, self.headline)
         # @ e ícone (opcional)
         if self.overlay is None:
             return out
@@ -599,7 +725,7 @@ def main():
     E = cfg["E"]
     fps = E["saida"]["fps"]
     src = str(ROOT / cfg["fonte"])
-    cache = WORK / "cache" / cfg["id"]
+    cache = VID / "cache" / cfg["id"]
     cache.mkdir(parents=True, exist_ok=True)
     words = load_words()
     pieces, total = build_edl(cfg, words)
@@ -621,7 +747,7 @@ def main():
             fr = frame_at(src, tela_t_de(ins, ts)) if ins else (frame_at(src, cq) if cq else fr_live)
             cam = camera_at(sorted(ins["camera"], key=lambda k: k["t"]), ts - ins["de"], E) if ins else \
                 camera_at(seg_keys(cfg, p["seg"]), ts, E)
-            img = comp.compose(fr, cam, tela_t_de(ins, ts) if ins else ts, cam_frame=fr_live)
+            img = comp.compose(fr, cam, tela_t_de(ins, ts) if ins else (cq or ts), cam_frame=fr_live, t_live=ts)
             tmp = cache / f"previa_{i}.png"
             cv2.imwrite(str(tmp), img)
             outp = cache / f"previa_{i}_leg.png"
@@ -689,7 +815,7 @@ def main():
                 cam = camera_at(sorted(ins["camera"], key=lambda k: k["t"]), ts - ins["de"], E)
             elif cq is not None and hold.get(round((cq - a0) * fps)) is not None:
                 tela = hold[round((cq - a0) * fps)]
-            img = comp.compose(tela, cam, t_tela, cam_frame=fr)
+            img = comp.compose(tela, cam, t_tela if (ins is not None or cq is None) else cq, cam_frame=fr, t_live=ts)
             enc.stdin.write(img.tobytes())
             n_done += 1
             if n_done % 150 == 0:

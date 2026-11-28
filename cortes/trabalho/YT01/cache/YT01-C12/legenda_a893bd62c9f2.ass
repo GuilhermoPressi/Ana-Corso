@@ -1,0 +1,56 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Hook,Anton,118,&H00FFFFFF,&H000000FF,&H00000000,&H96000000,0,0,0,0,100,100,1,0,1,8,4,8,40,40,0,1
+Style: Cap,Anton,82,&H00FFFFFF,&H000000FF,&H00000000,&H96000000,0,0,0,0,100,100,1,0,1,7,3,2,40,40,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.39,0:00:01.05,Cap,,0,0,0,,{\pos(540,1072)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}SEMANA EU SUBO
+Dialogue: 1,0:00:01.05,0:00:01.67,Cap,,0,0,0,,{\pos(540,1072)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}{\c&H000AD6FF}5{\r}
+Dialogue: 1,0:00:01.67,0:00:02.77,Cap,,0,0,0,,{\pos(540,1072)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}{\c&H000AD6FF}10{\r} CRIATIVOS EM
+Dialogue: 1,0:00:02.77,0:00:03.33,Cap,,0,0,0,,{\pos(540,1072)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}{\c&H000AD6FF}VÍDEO{\r}
+Dialogue: 1,0:00:03.33,0:00:04.33,Cap,,0,0,0,,{\pos(540,1072)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}NÃO TRABALHO COM
+Dialogue: 1,0:00:04.33,0:00:04.73,Cap,,0,0,0,,{\pos(540,1072)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}{\c&H000AD6FF}IMAGEM{\r}
+Dialogue: 1,0:00:04.73,0:00:05.67,Cap,,0,0,0,,{\pos(540,1072)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}NEM {\c&H000AD6FF}ESTÁTICO{\r}
+Dialogue: 1,0:00:05.67,0:00:06.79,Cap,,0,0,0,,{\pos(540,1072)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}NEM {\c&H000AD6FF}CARROSSEL{\r}
+Dialogue: 1,0:00:06.79,0:00:07.41,Cap,,0,0,0,,{\pos(540,1072)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}NADA DO TIPO
+Dialogue: 1,0:00:07.41,0:00:08.29,Cap,,0,0,0,,{\pos(540,1072)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}TEM PESSOAS QUE
+Dialogue: 1,0:00:08.29,0:00:08.85,Cap,,0,0,0,,{\pos(540,1072)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}VENDEM ASSIM
+Dialogue: 1,0:00:08.85,0:00:09.19,Cap,,0,0,0,,{\pos(540,1072)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}EU
+Dialogue: 1,0:00:09.19,0:00:09.65,Cap,,0,0,0,,{\pos(540,1072)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}GUILHERMO
+Dialogue: 1,0:00:09.65,0:00:10.79,Cap,,0,0,0,,{\pos(540,1072)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}{\c&H000AD6FF}NUNCA{\r} CONSEGUI
+Dialogue: 1,0:00:10.79,0:00:11.31,Cap,,0,0,0,,{\pos(540,1072)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}VENDER DESTA
+Dialogue: 1,0:00:11.31,0:00:11.81,Cap,,0,0,0,,{\pos(540,1072)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}FORMA
+Dialogue: 1,0:00:11.81,0:00:12.68,Cap,,0,0,0,,{\pos(540,1072)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}TÁ?
+Dialogue: 1,0:00:12.68,0:00:12.92,Cap,,0,0,0,,{\pos(540,1072)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}ASSIM
+Dialogue: 1,0:00:12.92,0:00:13.72,Cap,,0,0,0,,{\pos(540,1072)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}CONSEGUI FAZER
+Dialogue: 1,0:00:13.72,0:00:14.12,Cap,,0,0,0,,{\pos(540,1072)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}VENDAS
+Dialogue: 1,0:00:14.12,0:00:14.80,Cap,,0,0,0,,{\pos(540,1072)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}MAS NADA QUE
+Dialogue: 1,0:00:14.80,0:00:15.06,Cap,,0,0,0,,{\pos(540,1072)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}AH
+Dialogue: 1,0:00:15.06,0:00:15.60,Cap,,0,0,0,,{\pos(540,1072)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}NOSSA
+Dialogue: 1,0:00:15.60,0:00:16.60,Cap,,0,0,0,,{\pos(540,1072)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}QUE SUSTENTOU
+Dialogue: 1,0:00:16.60,0:00:17.46,Cap,,0,0,0,,{\pos(540,1072)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}POR SEMANAS ESSE
+Dialogue: 1,0:00:17.46,0:00:17.90,Cap,,0,0,0,,{\pos(540,1072)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}CRIATIVO
+Dialogue: 1,0:00:17.90,0:00:18.44,Cap,,0,0,0,,{\pos(540,1072)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}{\c&H000AD6FF}NUNCA{\r} UM
+Dialogue: 1,0:00:18.44,0:00:18.70,Cap,,0,0,0,,{\pos(540,1072)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}CRIATIVO
+Dialogue: 1,0:00:18.70,0:00:19.26,Cap,,0,0,0,,{\pos(540,1072)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}{\c&H000AD6FF}ESTÁTICO{\r} DEU O
+Dialogue: 1,0:00:19.26,0:00:19.74,Cap,,0,0,0,,{\pos(540,1072)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}RESULTADO QUE TÁ
+Dialogue: 1,0:00:19.74,0:00:20.74,Cap,,0,0,0,,{\pos(540,1072)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}DANDO O {\c&H000AD6FF}AD82{\r}
+Dialogue: 1,0:00:20.74,0:00:21.28,Cap,,0,0,0,,{\pos(540,1072)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}POR EXEMPLO
+Dialogue: 1,0:00:21.28,0:00:21.62,Cap,,0,0,0,,{\pos(540,1072)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}PORQUE EU
+Dialogue: 1,0:00:21.62,0:00:22.10,Cap,,0,0,0,,{\pos(540,1072)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}ACREDITO MUITO
+Dialogue: 1,0:00:22.10,0:00:22.64,Cap,,0,0,0,,{\pos(540,1072)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}NO {\c&H000AD6FF}TEMPO{\r} DE
+Dialogue: 1,0:00:22.64,0:00:22.82,Cap,,0,0,0,,{\pos(540,1072)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}{\c&H000AD6FF}TELA{\r}
+Dialogue: 1,0:00:22.82,0:00:23.56,Cap,,0,0,0,,{\pos(540,1072)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}PESSOA QUE TEM
+Dialogue: 1,0:00:23.56,0:00:24.26,Cap,,0,0,0,,{\pos(540,1072)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}{\c&H000AD6FF}TEMPO{\r} DE {\c&H000AD6FF}TELA{\r}
+Dialogue: 1,0:00:24.26,0:00:25.06,Cap,,0,0,0,,{\pos(540,1072)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}TE ASSISTINDO
+Dialogue: 1,0:00:25.06,0:00:26.04,Cap,,0,0,0,,{\pos(540,1072)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}ELA {\c&H000AD6FF}COMPRA{\r} MAIS
+Dialogue: 1,0:00:26.04,0:00:26.17,Cap,,0,0,0,,{\pos(540,1072)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}TU
+Dialogue: 2,0:00:00.00,0:00:02.80,Hook,,0,0,0,,{\pos(540,300)}{\fad(0,180)\fscx55\fscy55\t(0,110,\fscx106\fscy106)\t(110,190,\fscx100\fscy100)}NÃO USO CRIATIVO\N{\c&H000AD6FF}ESTÁTICO{\r}

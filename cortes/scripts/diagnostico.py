@@ -18,7 +18,8 @@ def main(src: str) -> None:
         check=True, capture_output=True, text=True,
     ).stdout
     info = json.loads(out)
-    (ROOT / "trabalho" / "probe.json").write_text(json.dumps(info, indent=2))
+    (ROOT / "trabalho" / Path(src).stem).mkdir(parents=True, exist_ok=True)
+    (ROOT / "trabalho" / Path(src).stem / "probe.json").write_text(json.dumps(info, indent=2))
 
     fmt = info["format"]
     dur = float(fmt["duration"])

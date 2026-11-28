@@ -3,7 +3,8 @@
 Uso: python3 scripts/candidatos.py  (lê a lista CAND abaixo, grava trabalho/candidatos.json)"""
 import json
 from pathlib import Path
-W = Path(__file__).resolve().parent.parent / "trabalho"
+import sys as _s
+W = Path(__file__).resolve().parent.parent / "trabalho" / (_s.argv[1] if len(_s.argv) > 1 else "YT01")
 d = json.loads((W / "transcricao_revisada.json").read_text())
 words = [w for s in d["segments"] for w in s["words"]]
 

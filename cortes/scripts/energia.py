@@ -15,5 +15,6 @@ a = np.frombuffer(w.readframes(w.getnframes()), np.int16).astype(np.float32) / 3
 hop = 160
 n = len(a) // hop
 db = 20 * np.log10(np.sqrt((a[:n * hop].reshape(n, hop) ** 2).mean(1)) + 1e-9)
-np.save(ROOT / "trabalho" / "energia_10ms.npy", db.astype(np.float32))
+(ROOT / "trabalho" / Path(src).stem).mkdir(parents=True, exist_ok=True)
+np.save(ROOT / "trabalho" / Path(src).stem / "energia_10ms.npy", db.astype(np.float32))
 print(f"{n} quadros de 10 ms; piso (p10) {np.percentile(db, 10):.1f} dBFS")

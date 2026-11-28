@@ -22,12 +22,14 @@ WORK = ROOT / "trabalho"
 PROMPT = (
     "Gerenciador de Anúncios, Meta Ads, Facebook Ads, low ticket, infoproduto, ROI, ROAS, CPA, CPM, CTR, "
     "checkout, initiate checkout, página de vendas, criativo, campanha, conjunto de anúncios, público, "
-    "pixel, UTMify, Hotmart, Kiwify, faturamento, lucro líquido, R$ 105 mil, R$ 44 mil, R$ 61 mil."
+    "pixel, UTMify, Hotmart, Kiwify, ManyChat, faturamento, lucro líquido, order bump, upsell."
 )
 
 
 def main(src: str, model_name: str = "large-v3") -> None:
-    out_json = WORK / "transcricao.json"
+    vd = WORK / Path(src).stem
+    vd.mkdir(parents=True, exist_ok=True)
+    out_json = vd / "transcricao.json"
     if out_json.exists() and json.loads(out_json.read_text()).get("model") == model_name:
         print("cache: transcrição já existe, pulando")
         return
@@ -60,7 +62,7 @@ def main(src: str, model_name: str = "large-v3") -> None:
         lines.append(f"[{int(m):02d}:{s:05.2f}] {seg.text.strip()}")
         print(lines[-1], flush=True)
     out_json.write_text(json.dumps(data, ensure_ascii=False, indent=1))
-    (WORK / "transcricao.txt").write_text("\n".join(lines))
+    (vd / "transcricao.txt").write_text("\n".join(lines))
     print(f"ok em {time.time() - t0:.0f}s")
 
 
