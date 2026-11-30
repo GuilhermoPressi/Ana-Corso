@@ -488,6 +488,15 @@ class Compositor:
 
     def _sobrepor(self, out, ov):
         ox, oy, rgb, al = ov
+        if ov is self.headline:
+            dur = self.E["headline"].get("dur")
+            t = getattr(self, "t_out", 0.0)
+            if dur is not None:
+                fade = self.E["headline"].get("fade", 0.25)
+                if t >= dur:
+                    return out
+                if t > dur - fade:
+                    al = al * ((dur - t) / fade)
         hh, ww = rgb.shape[:2]
         reg = out[oy:oy + hh, ox:ox + ww].astype(np.float32)
         out[oy:oy + hh, ox:ox + ww] = (reg * (1 - al) + rgb * al).astype(np.uint8)
@@ -755,6 +764,7 @@ def main():
             ts = p["a"] + (to - p["out"])
             cq = congelado(cfg, ts)
             ins = insercao(cfg, ts)
+            comp.t_out = to
             fr_live = frame_at(src, ts)
             fr = frame_at(src, tela_t_de(ins, ts)) if ins else (frame_at(src, cq) if cq else fr_live)
             cam = camera_at(sorted(ins["camera"], key=lambda k: k["t"]), ts - ins["de"], E) if ins else \
@@ -827,6 +837,7 @@ def main():
                 cam = camera_at(sorted(ins["camera"], key=lambda k: k["t"]), ts - ins["de"], E)
             elif cq is not None and hold.get(round((cq - a0) * fps)) is not None:
                 tela = hold[round((cq - a0) * fps)]
+            comp.t_out = n_done / fps
             img = comp.compose(tela, cam, t_tela if (ins is not None or cq is None) else cq, cam_frame=fr, t_live=ts)
             enc.stdin.write(img.tobytes())
             n_done += 1

@@ -6,17 +6,22 @@
   "tipo": "revelação de número",
   "rank": 7,
   "nota": 8.5,
-  "_gancho_reordenado": "NÃO",
+  "_gancho_reordenado": "NÃO, mas junta 2 trechos: números (0:12,8) + resumo do que foi feito (17:41,8). Tirada a frase 'vou mostrar tudo que apliquei' que prometia sem mostrar.",
   "segmentos": [
     {
-      "de": 0.0,
+      "de": 12.82,
       "ate": 20.94,
-      "papel": "unico"
+      "papel": "números"
+    },
+    {
+      "de": 1061.8,
+      "ate": 1090.22,
+      "papel": "o que eu fiz (resumo do fim do vídeo)"
     }
   ],
   "camera": [
     {
-      "t": 0,
+      "t": 12.82,
       "roi": [
         718,
         1100,
@@ -72,8 +77,14 @@
     "faturamento",
     "investido",
     "low",
-    "ticket"
+    "ticket",
+    "apostila",
+    "nichada",
+    "dor",
+    "criativos",
+    "página",
+    "tráfego"
   ],
-  "legenda_post": "R$ 259 mil de faturamento, R$ 107 mil investidos e R$ 152 mil de lucro este mês com low ticket.\nNo vídeo completo eu mostro tudo que apliquei nesse projeto.\nComece a me seguir para mais bastidores de low ticket.",
+  "legenda_post": "R$ 259 mil de faturamento, R$ 107 mil investidos e R$ 152 mil de lucro este mês com low ticket.\nO que eu fiz: apostila nichada para uma dor específica, criativos bem diferentes mostrando o produto e uma página no formato certo.\nComece a me seguir para mais bastidores de low ticket.",
   "cta": "nenhum"
 }

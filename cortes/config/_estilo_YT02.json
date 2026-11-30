@@ -2,13 +2,50 @@
   "_doc": "Ajustes do YT02 sobre _estilo.json: webcam alterna tela cheia/quadradinho, headline vermelha fixa e formato horizontal opcional.",
   "layout_rosto": true,
   "pip_caixas": [
-    {"_doc": "UTMify", "de": 0, "ate": 23, "caixa": [2833, 483, 1007, 598]},
-    {"_doc": "página de vendas", "de": 300, "ate": 1000, "caixa": [2810, 800, 1030, 580]}
+    {
+      "_doc": "UTMify",
+      "de": 0,
+      "ate": 23,
+      "caixa": [
+        2833,
+        483,
+        1007,
+        598
+      ]
+    },
+    {
+      "_doc": "página de vendas",
+      "de": 300,
+      "ate": 1000,
+      "caixa": [
+        2810,
+        800,
+        1030,
+        580
+      ]
+    }
   ],
-  "rosto_vertical": {"_doc": "tela cheia: recorte 1080x1920 (s=1, sem ampliar) seguindo o rosto", "s": 1.0, "y_topo_fonte": 240, "quadrado_x_rosto": 2.4},
-  "webcam": {"lado_saida": 360, "base_y": 1080, "margem_direita": 36},
+  "rosto_vertical": {
+    "_doc": "tela cheia: recorte 1080x1920 (s=1, sem ampliar) seguindo o rosto",
+    "s": 1.0,
+    "y_topo_fonte": 240,
+    "quadrado_x_rosto": 2.4
+  },
+  "webcam": {
+    "lado_saida": 360,
+    "base_y": 1080,
+    "margem_direita": 36
+  },
   "borrar_padrao": [
-    {"_doc": "pasta 'Daniel' na barra lateral da UTMify (possível nome de cliente)", "x": 200, "y": 1270, "w": 260, "h": 95, "de": 0, "ate": 23}
+    {
+      "_doc": "pasta 'Daniel' na barra lateral da UTMify (possível nome de cliente)",
+      "x": 200,
+      "y": 1270,
+      "w": 260,
+      "h": 95,
+      "de": 0,
+      "ate": 23
+    }
   ],
   "headline": {
     "_doc": "faixa vermelha, texto branco Montserrat ExtraBold, palavras-chave em MAIÚSCULAS no próprio texto",
@@ -21,12 +58,30 @@
     "pad_x": 34,
     "pad_y": 24,
     "entrelinha": 1.16,
-    "y_topo": 1110
+    "y_topo": 1110,
+    "dur": 5.0,
+    "fade": 0.25
   },
-  "legenda": {"tamanho": 74, "base_y": 1525},
+  "legenda": {
+    "tamanho": 74,
+    "base_y": 1525
+  },
   "horizontal": {
-    "saida": {"largura": 1920, "altura": 1080},
-    "headline": {"tamanho": 46, "largura": 1440, "y_topo": 34, "pad_y": 16, "pad_x": 30},
-    "legenda": {"tamanho": 64, "base_y": 1030, "max_chars": 24}
+    "saida": {
+      "largura": 1920,
+      "altura": 1080
+    },
+    "headline": {
+      "tamanho": 46,
+      "largura": 1440,
+      "y_topo": 34,
+      "pad_y": 16,
+      "pad_x": 30
+    },
+    "legenda": {
+      "tamanho": 64,
+      "base_y": 1030,
+      "max_chars": 24
+    }
   }
 }

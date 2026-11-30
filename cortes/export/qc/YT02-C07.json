@@ -19,11 +19,11 @@
   },
   "duracao": {
    "ok": true,
-   "info": "vídeo 21.33s / EDL 21.33s"
+   "info": "vídeo 37.10s / EDL 37.10s"
   },
   "sincronia": {
    "ok": true,
-   "info": "vídeo 21.333s x áudio 21.333s"
+   "info": "vídeo 37.100s x áudio 37.098s"
   },
   "faststart": {
    "ok": true,
@@ -31,7 +31,7 @@
   },
   "loudness": {
    "ok": true,
-   "info": "-14.3 LUFS, TP -4.3 dBTP"
+   "info": "-14.2 LUFS, TP -4.2 dBTP"
   },
   "quadros_pretos": {
    "ok": true,
@@ -39,11 +39,11 @@
   },
   "congelados": {
    "ok": true,
-   "info": "ok (tela parada em 1 trechos é conteúdo estático; congelamento planejado: 0)"
+   "info": "ok (tela parada em 0 trechos é conteúdo estático; congelamento planejado: 0)"
   },
   "cortes_silencio": {
    "ok": true,
-   "info": "1 pedaços; cortes com voz: nenhum; emendas naturais (corte no mínimo + fade): ['seg 0: fim emendado com a palavra seguinte (mês.|Explicando)']"
+   "info": "2 pedaços; cortes com voz: nenhum; emendas naturais (corte no mínimo + fade): ['seg 0: fim emendado com a palavra seguinte (mês.|Explicando)']"
   }
  },
  "status_auto": "APROVADO",
