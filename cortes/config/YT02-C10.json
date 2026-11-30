@@ -1,0 +1,48 @@
+{
+  "id": "YT02-C10",
+  "arquivo": "YT02-C10_longo_opiniao",
+  "fonte": "brutos/YT02.mp4",
+  "formato": "vertical",
+  "tipo": "opinião forte",
+  "rank": 10,
+  "nota": 8,
+  "_gancho_reordenado": "NÃO",
+  "segmentos": [
+    {
+      "de": 222.22,
+      "ate": 303.94,
+      "papel": "unico"
+    }
+  ],
+  "camera": [
+    {
+      "t": 0,
+      "roi": [
+        1000,
+        0,
+        1215,
+        2160
+      ],
+      "ease": 0
+    }
+  ],
+  "insercoes": [],
+  "borrar": [],
+  "headline": "Por que uma oferta NICHADA vende MAIS no LOW TICKET",
+  "gancho_texto": "",
+  "gancho_falado": "A oferta, ela precisa ser nichada. O mais subnichada possível. Por que que ela tem que ser subnichada? Porque ",
+  "destaques": [
+    "nichada",
+    "subnichada",
+    "mim",
+    "Mounjaro",
+    "45",
+    "anos",
+    "15",
+    "mil",
+    "teclado",
+    "segmentar"
+  ],
+  "legenda_post": "Por que nichar a oferta? Porque acaba com a dúvida 'será que é pra mim?'.\nSe 15 mil pessoas compraram curso de teclado para igreja, você acha 15 mil mulheres 45+ que tomam Mounjaro.\nComece a me seguir para mais bastidores de low ticket.",
+  "cta": "nenhum"
+}

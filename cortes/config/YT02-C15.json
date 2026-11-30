@@ -1,0 +1,47 @@
+{
+  "id": "YT02-C15",
+  "arquivo": "YT02-C15_longo_passo-a-passo",
+  "fonte": "brutos/YT02.mp4",
+  "formato": "horizontal",
+  "tipo": "passo a passo",
+  "rank": 15,
+  "nota": 7,
+  "_gancho_reordenado": "NÃO",
+  "segmentos": [
+    {
+      "de": 641.07,
+      "ate": 695.12,
+      "papel": "unico"
+    }
+  ],
+  "camera": [
+    {
+      "t": 0,
+      "roi": [
+        0,
+        0,
+        3840,
+        2160
+      ],
+      "ease": 0
+    }
+  ],
+  "insercoes": [],
+  "borrar": [],
+  "headline": "A parte da página que faz a pessoa pensar: \"É PRA MIM\"",
+  "gancho_texto": "",
+  "gancho_falado": "Terceira dobra, pra quem é esse treinamento? Nessa terceira dobra ela funciona mais ou menos assim. Ela funcio",
+  "destaques": [
+    "terceira",
+    "dobra",
+    "mim",
+    "zero",
+    "orçamento",
+    "dores",
+    "emagrecer",
+    "treinou",
+    "corrida"
+  ],
+  "legenda_post": "Na página, a dobra 'Para quem é' lista as dores diferentes do seu público.\nCada pessoa se encontra em uma delas e pensa: 'é pra mim'.\nComece a me seguir para mais bastidores de low ticket.",
+  "cta": "nenhum"
+}

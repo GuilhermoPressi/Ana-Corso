@@ -1,0 +1,51 @@
+{
+  "id": "YT02-C14",
+  "arquivo": "YT02-C14_longo_passo-a-passo",
+  "fonte": "brutos/YT02.mp4",
+  "formato": "horizontal",
+  "tipo": "passo a passo",
+  "rank": 14,
+  "nota": 7.5,
+  "_gancho_reordenado": "NÃO",
+  "segmentos": [
+    {
+      "de": 881.02,
+      "ate": 941.14,
+      "papel": "unico"
+    }
+  ],
+  "camera": [
+    {
+      "t": 0,
+      "roi": [
+        0,
+        0,
+        3840,
+        2160
+      ],
+      "ease": 0
+    }
+  ],
+  "insercoes": [],
+  "borrar": [],
+  "headline": "Os FORMATOS de criativo que mais VENDEM no meu LOW TICKET",
+  "gancho_texto": "",
+  "gancho_falado": "Agora, o próximo nível. É o nível 2. O nível de criativos. Na parte de criativos, a gente vai trabalhar sempre",
+  "destaques": [
+    "5",
+    "criativos",
+    "3",
+    "vídeo",
+    "2",
+    "imagem",
+    "Stories",
+    "nota",
+    "WhatsApp",
+    "caixinha",
+    "pergunta",
+    "antes",
+    "depois"
+  ],
+  "legenda_post": "Os formatos de criativo que mais vendem no meu low ticket: nota do celular, print do WhatsApp, caixinha de pergunta e antes e depois.\nNunca dois iguais na mesma campanha.\nComece a me seguir para mais bastidores de low ticket.",
+  "cta": "nenhum"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "YT02-C12",
+  "arquivo": "YT02-C12_longo_passo-a-passo",
+  "fonte": "brutos/YT02.mp4",
+  "formato": "horizontal",
+  "tipo": "passo a passo",
+  "rank": 12,
+  "nota": 7.5,
+  "_gancho_reordenado": "NÃO",
+  "segmentos": [
+    {
+      "de": 313.56,
+      "ate": 383.21,
+      "papel": "unico"
+    }
+  ],
+  "camera": [
+    {
+      "t": 0,
+      "roi": [
+        0,
+        0,
+        3840,
+        2160
+      ],
+      "ease": 0
+    }
+  ],
+  "insercoes": [],
+  "borrar": [],
+  "headline": "Como eu escrevo a HEADLINE da minha PÁGINA DE VENDAS",
+  "gancho_texto": "",
+  "gancho_falado": "Vamos construir a nossa página de vendas. Agora na página de vendas eu vou mostrar pra vocês um exemplo de pág",
+  "destaques": [
+    "headline",
+    "descubra",
+    "copie",
+    "cole",
+    "200",
+    "protocolos",
+    "100",
+    "mil",
+    "30",
+    "dias",
+    "promessa",
+    "mecanismos"
+  ],
+  "legenda_post": "Como eu escrevo a headline da página de vendas: 'Descubra como' ou 'Copie e cole' + uma promessa com tempo ou tamanho.\nDepois vêm os mecanismos.\nComece a me seguir para mais bastidores de low ticket.",
+  "cta": "nenhum"
+}

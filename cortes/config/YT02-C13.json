@@ -1,0 +1,47 @@
+{
+  "id": "YT02-C13",
+  "arquivo": "YT02-C13_longo_passo-a-passo",
+  "fonte": "brutos/YT02.mp4",
+  "formato": "horizontal",
+  "tipo": "passo a passo",
+  "rank": 13,
+  "nota": 7.5,
+  "_gancho_reordenado": "NÃO",
+  "segmentos": [
+    {
+      "de": 565.45,
+      "ate": 640.17,
+      "papel": "unico"
+    }
+  ],
+  "camera": [
+    {
+      "t": 0,
+      "roi": [
+        0,
+        0,
+        3840,
+        2160
+      ],
+      "ease": 0
+    }
+  ],
+  "insercoes": [],
+  "borrar": [],
+  "headline": "Como eu uso IA para fazer o VÍDEO do meu produto na página",
+  "gancho_texto": "",
+  "gancho_falado": "Logo na sequência, nessa estrutura de página que tá vendendo ali 200 mil por mês, tem uma prévia em vídeo, mos",
+  "destaques": [
+    "prévia",
+    "vídeo",
+    "área",
+    "membros",
+    "apostila",
+    "IA",
+    "Claude",
+    "PDF",
+    "folheando"
+  ],
+  "legenda_post": "Na minha página, logo depois da primeira dobra vem uma prévia em vídeo mostrando o produto por dentro.\nEu mando para a IA o vídeo da área de membros e o PDF da apostila, e ela monta o vídeo.\nComece a me seguir para mais bastidores de low ticket.",
+  "cta": "nenhum"
+}

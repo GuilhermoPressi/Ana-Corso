@@ -1,0 +1,48 @@
+{
+  "id": "YT02-C03",
+  "arquivo": "YT02-C03_curto_opiniao",
+  "fonte": "brutos/YT02.mp4",
+  "formato": "vertical",
+  "tipo": "opinião forte",
+  "rank": 3,
+  "nota": 9,
+  "_gancho_reordenado": "NÃO",
+  "segmentos": [
+    {
+      "de": 122.38,
+      "ate": 165.14,
+      "papel": "unico"
+    }
+  ],
+  "camera": [
+    {
+      "t": 0,
+      "roi": [
+        1000,
+        0,
+        1215,
+        2160
+      ],
+      "ease": 0
+    }
+  ],
+  "insercoes": [],
+  "borrar": [],
+  "headline": "Os produtos LOW TICKET que MAIS FATURAM são os mais NICHADOS",
+  "gancho_texto": "",
+  "gancho_falado": "Primeiro ponto. Não vá pra grandes mercados. A tendência é as pessoas irem para emagrecimento, renda extra ou ",
+  "destaques": [
+    "grandes",
+    "mercados",
+    "nichar",
+    "nichado",
+    "psicopedagogos",
+    "esteticistas",
+    "botox",
+    "tecladistas",
+    "igreja",
+    "faturam"
+  ],
+  "legenda_post": "Não vá para grandes mercados como emagrecimento ou renda extra.\nOs meus mentorados que mais faturam vendem para nichos bem específicos: psicopedagogos, esteticistas, tecladistas cristãos.\nComece a me seguir para mais bastidores de low ticket.",
+  "cta": "nenhum"
+}

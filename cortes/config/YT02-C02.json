@@ -1,0 +1,47 @@
+{
+  "id": "YT02-C02",
+  "arquivo": "YT02-C02_curto_erro-comum",
+  "fonte": "brutos/YT02.mp4",
+  "formato": "vertical",
+  "tipo": "erro comum",
+  "rank": 2,
+  "nota": 9,
+  "_gancho_reordenado": "NÃO",
+  "segmentos": [
+    {
+      "de": 243.54,
+      "ate": 271.22,
+      "papel": "unico"
+    }
+  ],
+  "camera": [
+    {
+      "t": 0,
+      "roi": [
+        1000,
+        0,
+        1215,
+        2160
+      ],
+      "ease": 0
+    }
+  ],
+  "insercoes": [],
+  "borrar": [],
+  "headline": "Como acabar com a dúvida \"SERÁ QUE É PRA MIM?\" no seu LOW TICKET",
+  "gancho_texto": "",
+  "gancho_falado": "E uma das maiores objeções que tem um low ticket é Será que é pra mim? Todo mundo tem essa dúvida. Agora, se t",
+  "destaques": [
+    "mim",
+    "dúvida",
+    "Mounjaro",
+    "45",
+    "anos",
+    "dieta",
+    "8",
+    "quilos",
+    "específica"
+  ],
+  "legenda_post": "A maior objeção do low ticket é 'será que é pra mim?'.\nQuando a oferta é nichada (ex.: dieta para quem toma Mounjaro), a pessoa já sabe na hora: é pra mim.\nComece a me seguir para mais bastidores de low ticket.",
+  "cta": "nenhum"
+}

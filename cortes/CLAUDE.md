@@ -38,8 +38,7 @@ No ambiente de nuvem `ana-corso` os hosts do Drive e do Hugging Face já estão 
    `python3 scripts/transcrever.py brutos/YT02.mp4 large-v3` e depois `python3 scripts/revisar_transcricao.py`
    (ajustar `TROCAS` e `ALERTAS` no script para o vocabulário/números do vídeo).
 4. **Energia do áudio** (obrigatório para os cortes): `python3 scripts/energia.py brutos/YT02.mp4`
-   -> `trabalho/energia_10ms.npy`. Atenção: `trabalho/` hoje guarda um vídeo por vez (transcrição, energia,
-   webcam); para outro vídeo, mova os arquivos do anterior ou rode numa cópia da pasta.
+   -> `trabalho/energia_10ms.npy`. Cada vídeo usa a própria pasta `trabalho/<YTxx>/`.
 5. **Webcam**: medir a caixa do PiP (`scripts/grade.py` num quadro) e validar o vídeo todo com
    `python3 scripts/detectar_webcam.py brutos/YT02.mp4 x y w h`. Atualizar `webcam.fonte_caixa` e `pip_mascara` no `_estilo.json`.
 6. **Garimpo**: candidatos em `trabalho/candidatos_brutos.json` -> `python3 scripts/candidatos.py`.
@@ -93,6 +92,24 @@ segue ao vivo. Usar só para tirar obstrução, sempre o mesmo conteúdo de pouc
 - `insercoes`, `congelar`, `borrar` (caixas em px 4K, opcional `de`/`ate` no tempo da tela).
 - `gancho_texto`, `gancho_falado`, `destaques`, `legenda_post`, `cta`, `nota`, `tipo`, `arquivo`.
 - `previa`/`previa_rotulos`: tempos de saída para a folha de quadros.
+
+## YT02 (novembro/2026): o que mudou e foi aprovado
+- **Pastas por vídeo**: tudo de um vídeo fica em `trabalho/<YTxx>/` (transcrição, energia, rosto, cache). Scripts recebem
+  o vídeo (`brutos/YT02.mp4`) ou o nome (`revisar_transcricao.py YT02`, `candidatos.py YT02`).
+- **Estilo por vídeo**: `config/_estilo_<YTxx>.json` sobrepõe o `_estilo.json`.
+- **Webcam que alterna tela cheia / quadradinho**: `scripts/mapa_rosto.py` (estado por segundo) + `scripts/graficos.py`
+  (trechos de slide/gráfico, 0,1 s). Com `layout_rosto: true`:
+  - você em tela cheia -> recorte vertical 1080x1920 seguindo o rosto (sem ampliar, sem quadrado);
+  - gráfico/slide -> slide inteiro na largura, fundo desfocado, sem quadrado;
+  - tela compartilhada -> quadrado da webcam recortado da caixa do PiP do trecho (`pip_caixas`).
+- **Headline (padrão aprovado)**: faixa vermelha #E3262B, texto branco Montserrat Bold 60 px, 2–3 linhas centralizadas,
+  palavras-chave em MAIÚSCULAS no próprio texto (`"headline"` no JSON do corte). Fica **só nos primeiros 5 s** (fade 0,25 s).
+  Vertical: y 1110 (altura do peito), legenda logo abaixo (y 1525). Horizontal: no topo.
+  Comunicação simples, do jeito que ele fala; nada de promessa que a fala não faz.
+- **Formato horizontal** (`"formato": "horizontal"`): 1920x1080, quadro inteiro com a webcam no lugar original.
+  Usar quando o vertical cortaria informação importante (ex.: página de vendas).
+- **Regra do dono**: corte não pode prometer e não entregar ("vou te mostrar...") e cortar antes de mostrar.
+  Se a promessa não se cumpre dentro do corte, tire a frase ou emende com o trecho que entrega (pode ser de outro momento).
 
 ## Sensíveis já mapeados no YT01
 - Barra de favoritos (nomes de clientes/mentorias): borrada sempre (`borrar_padrao`).

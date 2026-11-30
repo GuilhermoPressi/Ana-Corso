@@ -1,0 +1,47 @@
+{
+  "id": "YT02-C11",
+  "arquivo": "YT02-C11_longo_passo-a-passo",
+  "fonte": "brutos/YT02.mp4",
+  "formato": "horizontal",
+  "tipo": "passo a passo",
+  "rank": 11,
+  "nota": 8,
+  "_gancho_reordenado": "NÃO",
+  "segmentos": [
+    {
+      "de": 433.73,
+      "ate": 511.97,
+      "papel": "unico"
+    }
+  ],
+  "camera": [
+    {
+      "t": 0,
+      "roi": [
+        0,
+        0,
+        3840,
+        2160
+      ],
+      "ease": 0
+    }
+  ],
+  "insercoes": [],
+  "borrar": [],
+  "headline": "A frase que QUEBRA a objeção \"É PRA MIM?\" na sua PÁGINA",
+  "gancho_texto": "",
+  "gancho_falado": "Aqui é uma hora de quebrar a objeção, tá? Aqui é o momento de provar pra ele que se ele tem alguma dúvida, por",
+  "destaques": [
+    "objeção",
+    "mim",
+    "zero",
+    "aparecer",
+    "botox",
+    "intercorrências",
+    "validada",
+    "profissionais",
+    "dobra"
+  ],
+  "legenda_post": "Logo depois da headline da página, quebre a objeção 'será que é pra mim?'.\n'Mesmo começando do absoluto zero, sem precisar aparecer...' Três frases que pegam o público inteiro.\nComece a me seguir para mais bastidores de low ticket.",
+  "cta": "nenhum"
+}

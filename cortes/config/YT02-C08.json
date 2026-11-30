@@ -1,0 +1,47 @@
+{
+  "id": "YT02-C08",
+  "arquivo": "YT02-C08_curto_passo-a-passo",
+  "fonte": "brutos/YT02.mp4",
+  "formato": "vertical",
+  "tipo": "passo a passo",
+  "rank": 8,
+  "nota": 8,
+  "_gancho_reordenado": "NÃO",
+  "segmentos": [
+    {
+      "de": 29.06,
+      "ate": 64.18,
+      "papel": "unico"
+    }
+  ],
+  "camera": [
+    {
+      "t": 0,
+      "roi": [
+        1000,
+        0,
+        1215,
+        2160
+      ],
+      "ease": 0
+    }
+  ],
+  "insercoes": [],
+  "borrar": [],
+  "headline": "Por que o seu LOW TICKET precisa ser um produto que a pessoa CONSEGUE VER",
+  "gancho_texto": "",
+  "gancho_falado": "A primeira etapa do produto é a gente vender algo tangível, vender algo que a gente consiga tocar ou que a gen",
+  "destaques": [
+    "tangível",
+    "tocar",
+    "celular",
+    "produto",
+    "criativos",
+    "apostila",
+    "aplicativos",
+    "100",
+    "mil"
+  ],
+  "legenda_post": "O low ticket que vende mostra o produto: a pessoa precisa ver o que vai receber.\nApostila sendo folheada, app na tela do celular... isso destravou mais de 100 mil por mês.\nComece a me seguir para mais bastidores de low ticket.",
+  "cta": "nenhum"
+}

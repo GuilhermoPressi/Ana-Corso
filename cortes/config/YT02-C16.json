@@ -1,0 +1,78 @@
+{
+  "id": "YT02-C16",
+  "arquivo": "YT02-C16_longo_numero",
+  "fonte": "brutos/YT02.mp4",
+  "formato": "vertical",
+  "tipo": "revelação de número",
+  "rank": 16,
+  "nota": 7,
+  "_gancho_reordenado": "NÃO. Tirada a abertura 'Como eu faria... / vou mostrar tudo que apliquei' (prometia sem entregar no corte).",
+  "segmentos": [
+    {
+      "de": 12.82,
+      "ate": 64.18,
+      "papel": "números + 1ª etapa"
+    }
+  ],
+  "camera": [
+    {
+      "t": 12.82,
+      "roi": [
+        718,
+        1100,
+        1950,
+        500
+      ],
+      "ease": 0
+    },
+    {
+      "t": 15.0,
+      "roi": [
+        678,
+        1114,
+        1000,
+        230
+      ],
+      "ease": 0.5
+    },
+    {
+      "t": 16.6,
+      "roi": [
+        1726,
+        1114,
+        1000,
+        230
+      ],
+      "ease": 0.5
+    },
+    {
+      "t": 18.2,
+      "roi": [
+        2990,
+        1114,
+        1000,
+        230
+      ],
+      "ease": 0.5
+    }
+  ],
+  "insercoes": [],
+  "borrar": [],
+  "headline": "A 1ª ETAPA para fazer 100 MIL por mês com LOW TICKET: o PRODUTO",
+  "gancho_texto": "",
+  "gancho_falado": "Como eu faria os meus primeiros 100 mil por mês com low ticket se eu estivesse começando do zero? Hoje eu vou ",
+  "destaques": [
+    "259",
+    "107",
+    "152",
+    "lucro",
+    "produto",
+    "tangível",
+    "tocar",
+    "celular",
+    "100",
+    "mil"
+  ],
+  "legenda_post": "R$ 259 mil de faturamento e R$ 152 mil de lucro este mês com low ticket.\nA primeira etapa: um produto que a pessoa consegue ver e tocar.\nComece a me seguir para mais bastidores de low ticket.",
+  "cta": "nenhum"
+}

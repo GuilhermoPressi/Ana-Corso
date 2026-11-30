@@ -1,0 +1,48 @@
+{
+  "id": "YT02-C09",
+  "arquivo": "YT02-C09_longo_passo-a-passo",
+  "fonte": "brutos/YT02.mp4",
+  "formato": "vertical",
+  "tipo": "passo a passo",
+  "rank": 9,
+  "nota": 8,
+  "_gancho_reordenado": "NÃO",
+  "segmentos": [
+    {
+      "de": 952.26,
+      "ate": 1012.98,
+      "papel": "unico"
+    }
+  ],
+  "camera": [
+    {
+      "t": 0,
+      "roi": [
+        1000,
+        0,
+        1215,
+        2160
+      ],
+      "ease": 0
+    }
+  ],
+  "insercoes": [],
+  "borrar": [],
+  "headline": "Como fazer 5 CRIATIVOS diferentes falando a MESMA COISA",
+  "gancho_texto": "",
+  "gancho_falado": "Três criativos em vídeo. Esses criativos em vídeo é uma regra ter? Não. Tu pode fazer os cinco em imagem, desd",
+  "destaques": [
+    "vídeo",
+    "imagem",
+    "cinco",
+    "diferentes",
+    "formato",
+    "academia",
+    "narrando",
+    "produto",
+    "200",
+    "protocolos"
+  ],
+  "legenda_post": "5 criativos não precisam ser 5 ideias diferentes.\nA mesma fala vira 3 anúncios: só você falando, você com um vídeo embaixo, ou só a narração.\nComece a me seguir para mais bastidores de low ticket.",
+  "cta": "nenhum"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "YT02-C05",
+  "arquivo": "YT02-C05_curto_passo-a-passo",
+  "fonte": "brutos/YT02.mp4",
+  "formato": "vertical",
+  "tipo": "passo a passo",
+  "rank": 5,
+  "nota": 8.5,
+  "_gancho_reordenado": "NÃO",
+  "segmentos": [
+    {
+      "de": 1001.92,
+      "ate": 1025.36,
+      "papel": "unico"
+    }
+  ],
+  "camera": [
+    {
+      "t": 0,
+      "roi": [
+        1000,
+        0,
+        1215,
+        2160
+      ],
+      "ease": 0
+    }
+  ],
+  "insercoes": [],
+  "borrar": [],
+  "headline": "A estrutura de campanha que eu uso no LOW TICKET: 1-1-5",
+  "gancho_texto": "",
+  "gancho_falado": "Precisa testar os formatos. Mas é muito legal que, se não em todos, mas pelo menos em dois a três criativos al",
+  "destaques": [
+    "produto",
+    "criativos",
+    "1",
+    "5",
+    "campanha",
+    "conjunto",
+    "Advantage+",
+    "aberto",
+    "segmentação"
+  ],
+  "legenda_post": "Minha estrutura de campanha no low ticket: 1-1-5.\n1 campanha, 1 conjunto Advantage+ totalmente aberto e 5 criativos, pelo menos 2 ou 3 mostrando o produto.\nComece a me seguir para mais bastidores de low ticket.",
+  "cta": "nenhum"
+}

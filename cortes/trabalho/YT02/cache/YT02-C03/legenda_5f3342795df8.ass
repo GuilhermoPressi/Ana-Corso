@@ -1,0 +1,70 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Hook,Anton,118,&H00FFFFFF,&H000000FF,&H00000000,&H96000000,0,0,0,0,100,100,1,0,1,8,4,8,40,40,0,1
+Style: Cap,Anton,74,&H00FFFFFF,&H000000FF,&H00000000,&H96000000,0,0,0,0,100,100,1,0,1,7,3,2,40,40,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.47,0:00:00.85,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}PONTO
+Dialogue: 1,0:00:00.85,0:00:01.65,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}NÃO VÁ PRA
+Dialogue: 1,0:00:01.65,0:00:02.03,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}{\c&H000AD6FF}GRANDES{\r}
+Dialogue: 1,0:00:02.03,0:00:02.93,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}{\c&H000AD6FF}MERCADOS{\r}
+Dialogue: 1,0:00:02.93,0:00:03.97,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}A TENDÊNCIA É
+Dialogue: 1,0:00:03.97,0:00:04.61,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}AS PESSOAS IREM
+Dialogue: 1,0:00:04.61,0:00:04.81,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}PARA
+Dialogue: 1,0:00:04.81,0:00:05.93,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}EMAGRECIMENTO
+Dialogue: 1,0:00:05.93,0:00:06.79,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}RENDA EXTRA OU
+Dialogue: 1,0:00:06.79,0:00:07.51,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}RELACIONAMENTOS
+Dialogue: 1,0:00:07.51,0:00:08.19,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}E SÃO {\c&H000AD6FF}GRANDES{\r}
+Dialogue: 1,0:00:08.19,0:00:09.05,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}{\c&H000AD6FF}MERCADOS{\r}
+Dialogue: 1,0:00:09.47,0:00:10.09,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}SEGUIMENTE
+Dialogue: 1,0:00:10.09,0:00:10.51,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}NICHA
+Dialogue: 1,0:00:10.51,0:00:11.37,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}NÃO TENHA MEDO
+Dialogue: 1,0:00:11.37,0:00:12.41,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}DE {\c&H000AD6FF}NICHAR{\r}
+Dialogue: 1,0:00:12.85,0:00:13.65,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}ESSE QUE EU
+Dialogue: 1,0:00:13.65,0:00:14.73,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}VOU MOSTRAR NO
+Dialogue: 1,0:00:14.73,0:00:15.29,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}EXEMPLO PRA
+Dialogue: 1,0:00:15.29,0:00:16.51,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}VOCÊS É UM
+Dialogue: 1,0:00:16.51,0:00:17.35,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}PRODUTO QUE ELE
+Dialogue: 1,0:00:17.35,0:00:18.07,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}É EXTREMAMENTE
+Dialogue: 1,0:00:18.07,0:00:18.77,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}{\c&H000AD6FF}NICHADO{\r}
+Dialogue: 1,0:00:18.77,0:00:19.33,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}TÁ?
+Dialogue: 1,0:00:19.33,0:00:19.87,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}EU TENHO
+Dialogue: 1,0:00:19.87,0:00:20.57,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}MENTORADOS QUE
+Dialogue: 1,0:00:20.57,0:00:22.35,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}VENDEM APOSTILAS
+Dialogue: 1,0:00:22.35,0:00:23.29,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}COM PROTOCOLOS
+Dialogue: 1,0:00:23.29,0:00:23.63,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}PARA
+Dialogue: 1,0:00:23.63,0:00:25.27,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}{\c&H000AD6FF}PSICOPEDAGOGOS{\r}
+Dialogue: 1,0:00:25.27,0:00:26.27,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}QUE CUIDAM
+Dialogue: 1,0:00:26.27,0:00:26.29,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}DISSO
+Dialogue: 1,0:00:26.29,0:00:27.69,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}EU TENHO
+Dialogue: 1,0:00:27.69,0:00:28.65,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}MENTORADOS QUE
+Dialogue: 1,0:00:28.65,0:00:29.61,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}VENDEM APOSTILAS
+Dialogue: 1,0:00:29.61,0:00:29.83,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}PARA
+Dialogue: 1,0:00:29.83,0:00:30.67,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}{\c&H000AD6FF}ESTETICISTAS{\r} QUE
+Dialogue: 1,0:00:30.67,0:00:31.49,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}APLICAM {\c&H000AD6FF}BOTOX{\r} E
+Dialogue: 1,0:00:31.49,0:00:31.93,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}TÊM MEDO DE
+Dialogue: 1,0:00:31.93,0:00:32.35,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}ERRAR
+Dialogue: 1,0:00:32.35,0:00:33.13,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}EU TENHO
+Dialogue: 1,0:00:33.13,0:00:34.03,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}MENTORADOS QUE
+Dialogue: 1,0:00:34.03,0:00:34.59,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}APLICAM
+Dialogue: 1,0:00:34.59,0:00:35.55,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}MINICURSOS E
+Dialogue: 1,0:00:35.55,0:00:36.95,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}APOSTILAS PARA
+Dialogue: 1,0:00:36.95,0:00:37.63,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}{\c&H000AD6FF}TECLADISTAS{\r}
+Dialogue: 1,0:00:37.63,0:00:39.03,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}CRISTÃOS QUE TÊM
+Dialogue: 1,0:00:39.03,0:00:39.61,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}A DOR DE
+Dialogue: 1,0:00:39.61,0:00:40.03,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}NÃO CONSEGUIR
+Dialogue: 1,0:00:40.03,0:00:40.79,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}PREENCHER OS
+Dialogue: 1,0:00:40.79,0:00:41.27,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}LOUVORES NA
+Dialogue: 1,0:00:41.27,0:00:41.69,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}{\c&H000AD6FF}IGREJA{\r}
+Dialogue: 1,0:00:41.69,0:00:42.39,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}ESSES SÃO OS
+Dialogue: 1,0:00:42.39,0:00:42.67,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}QUE MAIS
+Dialogue: 1,0:00:42.67,0:00:43.15,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}{\c&H000AD6FF}FATURAM{\r}
+Dialogue: 1,0:00:43.15,0:00:43.27,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}QUEM

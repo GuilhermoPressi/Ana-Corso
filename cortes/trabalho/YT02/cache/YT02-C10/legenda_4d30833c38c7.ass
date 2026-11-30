@@ -1,0 +1,134 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Hook,Anton,118,&H00FFFFFF,&H000000FF,&H00000000,&H96000000,0,0,0,0,100,100,1,0,1,8,4,8,40,40,0,1
+Style: Cap,Anton,74,&H00FFFFFF,&H000000FF,&H00000000,&H96000000,0,0,0,0,100,100,1,0,1,7,3,2,40,40,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.17,0:00:00.51,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}OFERTA
+Dialogue: 1,0:00:00.51,0:00:00.93,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}ELA PRECISA SER
+Dialogue: 1,0:00:00.93,0:00:01.79,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}{\c&H000AD6FF}NICHADA{\r}
+Dialogue: 1,0:00:01.79,0:00:02.21,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}O MAIS
+Dialogue: 1,0:00:02.21,0:00:02.67,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}{\c&H000AD6FF}SUBNICHADA{\r}
+Dialogue: 1,0:00:02.67,0:00:03.15,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}POSSÍVEL
+Dialogue: 1,0:00:03.15,0:00:03.53,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}POR QUE QUE
+Dialogue: 1,0:00:03.53,0:00:03.83,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}ELA TEM QUE
+Dialogue: 1,0:00:03.83,0:00:04.73,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}SER {\c&H000AD6FF}SUBNICHADA?{\r}
+Dialogue: 1,0:00:04.73,0:00:06.59,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}PORQUE ELA VAI
+Dialogue: 1,0:00:06.59,0:00:07.33,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}ENTRAR NUMA
+Dialogue: 1,0:00:07.33,0:00:08.03,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}FATIA DE PÚBLICO
+Dialogue: 1,0:00:08.03,0:00:09.23,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}QUE É DIFERENTE
+Dialogue: 1,0:00:09.23,0:00:09.77,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}EXEMPLO DO
+Dialogue: 1,0:00:09.77,0:00:10.73,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}EMAGRECIMENTO
+Dialogue: 1,0:00:10.73,0:00:11.47,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}EU VENDO AQUI
+Dialogue: 1,0:00:11.47,0:00:12.15,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}UMA DIETA PRA
+Dialogue: 1,0:00:12.15,0:00:12.75,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}TU EMAGRECER {\c&H000AD6FF}8{\r}
+Dialogue: 1,0:00:12.75,0:00:13.61,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}QUILOS ATÉ O
+Dialogue: 1,0:00:13.61,0:00:14.23,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}FINAL DO MÊS
+Dialogue: 1,0:00:14.23,0:00:14.71,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}OH
+Dialogue: 1,0:00:14.71,0:00:15.21,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}UMA OFERTA
+Dialogue: 1,0:00:15.21,0:00:16.17,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}AGRESSIVA
+Dialogue: 1,0:00:16.17,0:00:16.77,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}ESTAMOS NO DIA
+Dialogue: 1,0:00:16.77,0:00:17.15,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}{\c&H000AD6FF}19{\r}
+Dialogue: 1,0:00:17.15,0:00:17.55,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}VOU PERDER QUASE
+Dialogue: 1,0:00:17.55,0:00:17.93,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}{\c&H000AD6FF}1{\r} QUILO POR
+Dialogue: 1,0:00:17.93,0:00:18.39,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}DIA?
+Dialogue: 1,0:00:18.39,0:00:18.97,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}AGORA
+Dialogue: 1,0:00:18.97,0:00:19.89,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}ESSA OFERTA É
+Dialogue: 1,0:00:19.89,0:00:20.39,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}UMA OFERTA QUE
+Dialogue: 1,0:00:20.39,0:00:21.23,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}SEMPRE VAI TER
+Dialogue: 1,0:00:21.23,0:00:21.61,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}E UMA DAS
+Dialogue: 1,0:00:21.61,0:00:22.51,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}MAIORES OBJEÇÕES
+Dialogue: 1,0:00:22.51,0:00:22.83,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}QUE TEM UM
+Dialogue: 1,0:00:22.83,0:00:23.37,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}LOW TICKET É
+Dialogue: 1,0:00:23.37,0:00:24.15,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}SERÁ QUE É
+Dialogue: 1,0:00:24.15,0:00:24.97,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}PRA {\c&H000AD6FF}MIM?{\r}
+Dialogue: 1,0:00:24.97,0:00:25.75,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}TODO MUNDO TEM
+Dialogue: 1,0:00:25.75,0:00:26.55,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}ESSA DÚVIDA
+Dialogue: 1,0:00:26.55,0:00:26.89,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}AGORA
+Dialogue: 1,0:00:26.89,0:00:27.33,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}SE TU FAZ
+Dialogue: 1,0:00:27.33,0:00:27.85,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}UM LOW TICKET
+Dialogue: 1,0:00:27.85,0:00:28.57,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}DE UMA DIETA
+Dialogue: 1,0:00:28.57,0:00:29.45,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}PRA EMAGRECER {\c&H000AD6FF}8{\r}
+Dialogue: 1,0:00:29.45,0:00:30.07,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}QUILOS ATÉ O
+Dialogue: 1,0:00:30.07,0:00:30.53,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}FINAL DO MÊS
+Dialogue: 1,0:00:30.53,0:00:31.65,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}PRA PESSOAS QUE
+Dialogue: 1,0:00:31.65,0:00:32.89,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}TOMAM {\c&H000AD6FF}MOUNJARO{\r}
+Dialogue: 1,0:00:32.89,0:00:33.21,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}ENTÃO
+Dialogue: 1,0:00:33.21,0:00:33.57,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}É UMA DIETA
+Dialogue: 1,0:00:33.57,0:00:34.17,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}ESPECÍFICA PRA
+Dialogue: 1,0:00:34.17,0:00:34.35,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}QUEM TOMA
+Dialogue: 1,0:00:34.35,0:00:35.23,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}{\c&H000AD6FF}MOUNJARO{\r}
+Dialogue: 1,0:00:35.23,0:00:35.93,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}A PESSOA QUE
+Dialogue: 1,0:00:35.93,0:00:36.79,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}TOMA {\c&H000AD6FF}MOUNJARO{\r} JÁ
+Dialogue: 1,0:00:36.79,0:00:37.29,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}NÃO VAI QUERER
+Dialogue: 1,0:00:37.29,0:00:37.51,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}AH
+Dialogue: 1,0:00:37.51,0:00:38.05,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}MAS SERÁ QUE
+Dialogue: 1,0:00:38.05,0:00:38.53,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}É PRA {\c&H000AD6FF}MIM?{\r}
+Dialogue: 1,0:00:38.53,0:00:38.75,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}NÃO
+Dialogue: 1,0:00:38.75,0:00:39.47,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}COM CERTEZA É
+Dialogue: 1,0:00:39.47,0:00:39.73,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}TU TOMA
+Dialogue: 1,0:00:39.73,0:00:40.09,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}{\c&H000AD6FF}MOUNJARO{\r}
+Dialogue: 1,0:00:40.09,0:00:41.17,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}É PRA TI
+Dialogue: 1,0:00:41.17,0:00:41.77,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}PODEMOS IR MAIS
+Dialogue: 1,0:00:41.77,0:00:42.17,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}LONGE
+Dialogue: 1,0:00:42.17,0:00:42.83,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}A GENTE PODE
+Dialogue: 1,0:00:42.83,0:00:43.47,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}IR PRA PESSOAS
+Dialogue: 1,0:00:43.47,0:00:44.37,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}QUE QUEREM
+Dialogue: 1,0:00:44.37,0:00:44.95,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}EMAGRECER {\c&H000AD6FF}8{\r}
+Dialogue: 1,0:00:44.95,0:00:45.49,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}QUILOS ATÉ O
+Dialogue: 1,0:00:45.49,0:00:46.11,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}FINAL DO MÊS
+Dialogue: 1,0:00:46.11,0:00:47.41,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}TOMANDO {\c&H000AD6FF}MOUNJARO{\r}
+Dialogue: 1,0:00:47.41,0:00:48.27,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}E TEM MAIS
+Dialogue: 1,0:00:48.27,0:00:49.61,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}DE {\c&H000AD6FF}45{\r} {\c&H000AD6FF}ANOS{\r}
+Dialogue: 1,0:00:49.61,0:00:50.39,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}É MAIS
+Dialogue: 1,0:00:50.39,0:00:51.25,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}ESPECÍFICA
+Dialogue: 1,0:00:51.25,0:00:51.95,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}O BRASIL É
+Dialogue: 1,0:00:51.95,0:00:52.35,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}GIGANTE
+Dialogue: 1,0:00:52.35,0:00:52.93,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}O MUNDO É
+Dialogue: 1,0:00:52.93,0:00:53.51,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}GIGANTE
+Dialogue: 1,0:00:53.51,0:00:54.07,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}ENTÃO
+Dialogue: 1,0:00:54.07,0:00:54.79,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}TU SEMPRE VAI
+Dialogue: 1,0:00:54.79,0:00:55.21,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}ACHAR PESSOAS
+Dialogue: 1,0:00:55.21,0:00:55.83,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}ESPECÍFICAS
+Dialogue: 1,0:00:55.83,0:00:56.43,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}SE A GENTE
+Dialogue: 1,0:00:56.43,0:00:57.73,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}ACHOU {\c&H000AD6FF}15{\r} {\c&H000AD6FF}MIL{\r}
+Dialogue: 1,0:00:57.73,0:00:58.57,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}PESSOAS PRA
+Dialogue: 1,0:00:58.57,0:00:59.29,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}COMPRAREM UM
+Dialogue: 1,0:00:59.29,0:01:01.49,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}CURSO DE APLICAR
+Dialogue: 1,0:01:01.49,0:01:02.81,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}APRENDER A TOCAR
+Dialogue: 1,0:01:02.81,0:01:03.59,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}{\c&H000AD6FF}TECLADO{\r} NA
+Dialogue: 1,0:01:03.59,0:01:04.55,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}IGREJA COM A
+Dialogue: 1,0:01:04.55,0:01:05.37,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}DOR DE PREENCHER
+Dialogue: 1,0:01:05.37,0:01:06.45,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}OS LOUVORES TU
+Dialogue: 1,0:01:06.45,0:01:07.23,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}ACHA QUE TU
+Dialogue: 1,0:01:07.23,0:01:07.67,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}NÃO VAI ACHAR
+Dialogue: 1,0:01:07.67,0:01:08.85,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}{\c&H000AD6FF}15{\r} {\c&H000AD6FF}MIL{\r} PESSOAS
+Dialogue: 1,0:01:08.85,0:01:09.89,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}QUE QUEREM
+Dialogue: 1,0:01:09.89,0:01:10.51,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}EMAGRECER {\c&H000AD6FF}8{\r}
+Dialogue: 1,0:01:10.51,0:01:11.01,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}QUILOS ATÉ O
+Dialogue: 1,0:01:11.01,0:01:11.45,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}FINAL DO MÊS
+Dialogue: 1,0:01:11.45,0:01:11.91,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}QUE TOMAM
+Dialogue: 1,0:01:11.91,0:01:12.79,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}{\c&H000AD6FF}MOUNJARO{\r} E QUE
+Dialogue: 1,0:01:12.79,0:01:13.13,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}TEM MAIS DE
+Dialogue: 1,0:01:13.13,0:01:13.89,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}{\c&H000AD6FF}45{\r} {\c&H000AD6FF}ANOS{\r} E
+Dialogue: 1,0:01:13.89,0:01:14.05,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}QUE SÃO
+Dialogue: 1,0:01:14.05,0:01:14.47,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}MULHERES
+Dialogue: 1,0:01:14.47,0:01:14.77,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}POR EXEMPLO
+Dialogue: 1,0:01:14.77,0:01:15.67,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}TU VAI CONSEGUIR
+Dialogue: 1,0:01:15.67,0:01:16.13,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}ACHAR MUITO
+Dialogue: 1,0:01:16.13,0:01:16.65,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}MAIS
+Dialogue: 1,0:01:16.65,0:01:17.09,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}ENTÃO
+Dialogue: 1,0:01:17.09,0:01:17.89,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}É POSSÍVEL
+Dialogue: 1,0:01:17.89,0:01:18.59,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}BASTA TU
+Dialogue: 1,0:01:18.59,0:01:19.35,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}CONSEGUIR
+Dialogue: 1,0:01:19.35,0:01:20.53,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}{\c&H000AD6FF}SEGMENTAR{\r}
+Dialogue: 1,0:01:20.53,0:01:21.63,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}NICHAR DA FORMA
+Dialogue: 1,0:01:21.63,0:01:22.11,Cap,,0,0,0,,{\pos(540,1525)}{\fscx88\fscy88\t(0,70,\fscx104\fscy104)\t(70,120,\fscx100\fscy100)}CERTA
