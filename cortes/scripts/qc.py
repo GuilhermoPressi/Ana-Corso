@@ -88,11 +88,29 @@ def qc(cfg_path):
             planejado.append((a0 - 0.3, a0 + (c["ate"] - c["de"]) + 0.3))
     # tela parada com a pessoa falando conta como "freeze" só se a webcam também parar: analisa a região do quadrado
     wc = E["webcam"]
-    S, x, y = wc["lado_saida"], E["saida"]["largura"] - wc["margem_direita"] - wc["lado_saida"], wc["base_y"] - wc["lado_saida"]
-    lg = ffmpeg_log(["-i", str(f), "-an", "-vf", f"crop={S}:{S}:{x}:{y},freezedetect=n=0.0008:d=0.6"])
+    comp = render.Compositor(cfg)
+    if comp.horizontal:  # webcam fica na posição original (PiP), escalada para 1920x1080
+        bx, by, bw, bh = (comp.pip_caixa(segs_t0 := cfg["segmentos"][0]["de"]) or wc["fonte_caixa"])
+        k = E["saida"]["largura"] / render.SRC_W
+        crop = f"{int(bw * k) // 2 * 2}:{int(bh * k) // 2 * 2}:{int(bx * k)}:{int(by * k)}"
+    else:
+        S, x, y = wc["lado_saida"], E["saida"]["largura"] - wc["margem_direita"] - wc["lado_saida"], wc["base_y"] - wc["lado_saida"]
+        crop = f"{S}:{S}:{x}:{y}"
+    lg = ffmpeg_log(["-i", str(f), "-an", "-vf", f"crop={crop},freezedetect=n=0.0008:d=0.6"])
     cam_fr = [(float(s), float(e)) for s, e in zip(re.findall(r"freeze_start: ([\d.]+)", lg), re.findall(r"freeze_end: ([\d.]+)", lg))]
-    # a webcam nunca pode congelar (o congelamento planejado é só da tela)
-    cam_ruim = cam_fr
+
+    def out_to_src(to):
+        for q in pieces:
+            if q["out"] - 1e-6 <= to < q["out"] + q["n"] / fps:
+                return q["a"] + to - q["out"]
+        return None
+    # a webcam nunca pode congelar; ignora trechos sem quadrado (você em tela cheia ou gráfico)
+    def sem_quadrado(z):
+        if comp.horizontal or comp.rosto is None:
+            return False
+        ts = [out_to_src(z[0] + (z[1] - z[0]) * u) for u in (0.1, 0.5, 0.9)]
+        return all(t is not None and comp.estado(t) in ("cheia", "grafico") for t in ts)
+    cam_ruim = [z for z in cam_fr if not sem_quadrado(z)]
     check("congelados", not cam_ruim, f"webcam parada (perde sincronia labial): {cam_ruim}" if cam_ruim else
           f"ok (tela parada em {len(fr)} trechos é conteúdo estático; congelamento planejado: {len(planejado)})")
     # cortes em silêncio real (energia do original nos 30 ms de cada lado do corte)

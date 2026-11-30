@@ -34,6 +34,7 @@ TROCAS = [
     (r"Seguimente, nicha", "Segmente, niche"),
     (r"\bentregados\b", "entregáveis"),
     (r"\blow-tickets\b", "low ticket"),
+    (r"^159$", "259"),  # YT02 0:15: dono confirmou que falou 259 mil (tela R$ 259.522,39)
 ]
 
 ALERTAS_YT02 = [

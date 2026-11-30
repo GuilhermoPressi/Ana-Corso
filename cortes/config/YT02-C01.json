@@ -1,0 +1,50 @@
+{
+  "id": "YT02-C01",
+  "arquivo": "YT02-C01_curto_passo-a-passo",
+  "fonte": "brutos/YT02.mp4",
+  "formato": "vertical",
+  "tipo": "passo a passo",
+  "rank": 1,
+  "nota": 9.5,
+  "_gancho_reordenado": "NÃO",
+  "segmentos": [
+    {
+      "de": 185.28,
+      "ate": 218.08,
+      "papel": "unico"
+    }
+  ],
+  "camera": [
+    {
+      "t": 0,
+      "roi": [
+        1000,
+        0,
+        1215,
+        2160
+      ],
+      "ease": 0
+    }
+  ],
+  "insercoes": [],
+  "borrar": [],
+  "headline": "Como sair do ZERO aos 100 MIL por mês: comece com R$ 100 POR DIA",
+  "gancho_texto": "",
+  "gancho_falado": "Então, eu te indico sempre começar mais simples. Lembrando, tu não precisa começar com uma oferta que vende 1 ",
+  "destaques": [
+    "simples",
+    "100",
+    "200",
+    "400",
+    "1000",
+    "mil",
+    "milhão",
+    "milhões",
+    "zero",
+    "contas",
+    "experiência",
+    "oferta"
+  ],
+  "legenda_post": "Você não precisa começar com uma oferta que vende 1 milhão por mês.\nComeça com R$ 100 por dia, depois 200, 400, 1.000... foi assim que eu cheguei nos 100 mil.\nComece a me seguir para mais bastidores de low ticket.",
+  "cta": "nenhum"
+}

@@ -430,10 +430,13 @@ class Compositor:
                 v[~ok] = np.interp(np.flatnonzero(~ok), np.flatnonzero(ok), v[ok]) if ok.any() else 1920
                 return np.array([np.median(v[max(0, i - k):i + k + 1]) for i in range(len(v))])
             self.rosto = {"estado": est, "cx": suav(cx), "cy": suav(cy), "fh": suav(fh)}
+            self.graficos = json.loads((VID / "rosto.json").read_text()).get("graficos", [])
 
     def estado(self, t):
         if self.rosto is None:
             return "pip"
+        if any(a <= t < b for a, b in self.graficos):
+            return "grafico"
         i = int(min(max(t, 0), len(self.rosto["estado"]) - 1))
         return self.rosto["estado"][i]
 
@@ -547,6 +550,14 @@ class Compositor:
         if self.horizontal:  # quadro inteiro 16:9, sem quadrado (o PiP original fica)
             out = cv2.resize(self._borrar(frame, t_src), (W, H), interpolation=cv2.INTER_AREA)
             return self._sobrepor(out, self.headline) if self.headline else out
+        if self.rosto is not None and self.estado(t_live) == "grafico" and abs(t_src - t_live) < 1e-3:
+            g = cv2.resize(self._borrar(frame, t_src), (W, W * SRC_H // SRC_W), interpolation=cv2.INTER_AREA)
+            bg = cv2.resize(frame, (SRC_W // 16, SRC_H // 16), interpolation=cv2.INTER_AREA)
+            bg = cv2.GaussianBlur(cv2.resize(bg[:, (bg.shape[1] - bg.shape[0] * W // H) // 2:][:, :bg.shape[0] * W // H], (W, H)), (0, 0), 25)
+            out = (bg * 0.55).astype(np.uint8)
+            gy = E.get("grafico_y", 420)
+            out[gy:gy + g.shape[0]] = g
+            return self._sobrepor(out, self.headline) if self.headline else out
         modo_rosto = self.rosto is not None and self.estado(t_live) == "cheia" and abs(t_src - t_live) < 1e-3
         if modo_rosto:  # você em tela cheia: recorte vertical acompanhando o rosto, sem quadrado
             fx, fy, fh = self.rosto_em(t_live)
@@ -577,7 +588,8 @@ class Compositor:
         sub = f[my0:my1, mx0:mx1]
         M[0, 2] += mx0 / s
         M[1, 2] += my0 / s
-        out = cv2.warpAffine(sub, M, (W, H), flags=cv2.INTER_LANCZOS4, borderMode=cv2.BORDER_REPLICATE)
+        out = cv2.warpAffine(sub, M, (W, H), flags=cv2.INTER_LANCZOS4, borderMode=cv2.BORDER_CONSTANT,
+                             borderValue=tuple(int(v) for v in E.get("fundo_cor", [22, 18, 16])))
         if s < E["zoom"]["nitidez_abaixo_de"]:
             bl = cv2.GaussianBlur(out, (0, 0), 1.2)
             out = cv2.addWeighted(out, 1.35, bl, -0.35, 0)
@@ -762,7 +774,7 @@ def main():
             lab = f"{rot[i] if i < len(rot) else ''}  {to:.1f}s (orig {ts:.1f}s)"
             cv2.rectangle(im, (0, comp.H - 70), (comp.W, comp.H), (0, 0, 0), -1)
             cv2.putText(im, lab, (20, comp.H - 22), cv2.FONT_HERSHEY_SIMPLEX, 1.3, (255, 255, 255), 3, cv2.LINE_AA)
-            tiles.append(cv2.resize(im, (540, 960), interpolation=cv2.INTER_AREA))
+            tiles.append(cv2.resize(im, (540, 960) if comp.H > comp.W else (960, 540), interpolation=cv2.INTER_AREA))
         sheet = np.hstack(tiles)
         dst = ROOT / "review" / f"{cfg['id']}_quadros.jpg"
         cv2.imwrite(str(dst), sheet, [cv2.IMWRITE_JPEG_QUALITY, 90])

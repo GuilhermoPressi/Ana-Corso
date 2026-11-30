@@ -1,0 +1,79 @@
+{
+  "id": "YT02-C07",
+  "arquivo": "YT02-C07_curto_numero",
+  "fonte": "brutos/YT02.mp4",
+  "formato": "vertical",
+  "tipo": "revelação de número",
+  "rank": 7,
+  "nota": 8.5,
+  "_gancho_reordenado": "NÃO",
+  "segmentos": [
+    {
+      "de": 0.0,
+      "ate": 20.94,
+      "papel": "unico"
+    }
+  ],
+  "camera": [
+    {
+      "t": 0,
+      "roi": [
+        718,
+        1100,
+        1950,
+        500
+      ],
+      "ease": 0
+    },
+    {
+      "t": 15.0,
+      "roi": [
+        678,
+        1114,
+        1000,
+        230
+      ],
+      "ease": 0.5
+    },
+    {
+      "t": 16.6,
+      "roi": [
+        1726,
+        1114,
+        1000,
+        230
+      ],
+      "ease": 0.5
+    },
+    {
+      "t": 18.2,
+      "roi": [
+        2990,
+        1114,
+        1000,
+        230
+      ],
+      "ease": 0.5
+    }
+  ],
+  "insercoes": [],
+  "borrar": [],
+  "headline": "R$ 152 MIL de LUCRO este mês com LOW TICKET",
+  "gancho_texto": "",
+  "gancho_falado": "Como eu faria os meus primeiros 100 mil por mês com low ticket se eu estivesse começando do zero? Hoje eu vou ",
+  "destaques": [
+    "100",
+    "mil",
+    "zero",
+    "259",
+    "107",
+    "152",
+    "lucro",
+    "faturamento",
+    "investido",
+    "low",
+    "ticket"
+  ],
+  "legenda_post": "R$ 259 mil de faturamento, R$ 107 mil investidos e R$ 152 mil de lucro este mês com low ticket.\nNo vídeo completo eu mostro tudo que apliquei nesse projeto.\nComece a me seguir para mais bastidores de low ticket.",
+  "cta": "nenhum"
+}

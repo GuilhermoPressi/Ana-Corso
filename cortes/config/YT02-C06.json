@@ -1,0 +1,50 @@
+{
+  "id": "YT02-C06",
+  "arquivo": "YT02-C06_curto_erro-comum",
+  "fonte": "brutos/YT02.mp4",
+  "formato": "horizontal",
+  "tipo": "erro comum",
+  "rank": 6,
+  "nota": 8.5,
+  "_gancho_reordenado": "NÃO",
+  "segmentos": [
+    {
+      "de": 833.69,
+      "ate": 872.02,
+      "papel": "unico"
+    }
+  ],
+  "camera": [
+    {
+      "t": 0,
+      "roi": [
+        0,
+        0,
+        3840,
+        2160
+      ],
+      "ease": 0
+    }
+  ],
+  "insercoes": [],
+  "borrar": [],
+  "headline": "O ERRO que quase todo mundo comete nas DÚVIDAS FREQUENTES da página",
+  "gancho_texto": "",
+  "gancho_falado": "E aqui por último, dúvidas frequentes. Essas dúvidas frequentes eu coloco aqui embaixo, ó. Então eu boto basta",
+  "destaques": [
+    "dúvidas",
+    "frequentes",
+    "erro",
+    "pagamento",
+    "acesso",
+    "específicas",
+    "mim",
+    "100",
+    "mil",
+    "entrega",
+    "produto",
+    "página"
+  ],
+  "legenda_post": "O erro nas dúvidas frequentes da página: só colocar 'pagamento seguro' e 'como terei acesso'.\nColoque as dúvidas que a pessoa tem na cabeça, tipo 'será que é pra mim?'.\nComece a me seguir para mais bastidores de low ticket.",
+  "cta": "nenhum"
+}
