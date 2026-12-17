@@ -1,52 +1,48 @@
 # Legendas Instagram: Lofi (15 a 21/12)
 
 ## 15/12
-2027 tá batendo na porta.
+Faltam poucos dias pra 2027.
 
-E tu vai entrar nele ainda sem saber de onde vem teu próximo cliente?
-
-Pensa nisso com calma.
+Tu tá indo pro ano novo do mesmo jeito que entrou nesse?
 
 #lowticket #negociodigital #infoproduto #marketingdigital #empreendedorismo
 
 ## 16/12
-A IA não vai tirar o lugar de quem sabe educar o próprio cliente.
+Tem coisa que nenhuma máquina faz por ti.
 
-Vai tirar de quem só depende de pico de venda e torce pro mês fechar.
+Já parou pra pensar no que é, no teu caso?
 
 #lowticket #negociodigital #infoproduto #marketingdigital #empreendedorismo
 
 ## 17/12
-Se eu tivesse uma clínica, eu só não queria passar mais um ano brigando com secretária e com agência.
+Se tu pudesse largar uma dor de cabeça em 2026 e não levar ela pra 2027,
 
-Queria paciente que já chega me conhecendo.
+qual seria?
 
 #lowticket #negociodigital #infoproduto #marketingdigital #empreendedorismo
 
 ## 18/12
-Paciente que já te conhece não fica comparando preço.
-
-Ele só quer ser atendido por ti.
+Por que a gente confia mais em quem nos ensinou alguma coisa?
 
 #lowticket #negociodigital #infoproduto #marketingdigital #empreendedorismo
 
 ## 19/12
-"Ah, mas isso é muito básico."
+Aquilo que parece óbvio pra ti
 
-Pra ti. Pro teu paciente, é exatamente o que ele precisava ouvir.
+talvez seja exatamente o que alguém tá procurando.
 
 #lowticket #negociodigital #infoproduto #marketingdigital #empreendedorismo
 
 ## 20/12
-Passei de 1 milhão esse ano sem fazer nenhum lançamento.
+Se eu pudesse voltar no começo e falar uma coisa só pra mim mesmo,
 
-O conselho que eu daria pra mim lá no começo tá nesse vídeo.
+seria isso aqui.
 
 #lowticket #negociodigital #infoproduto #marketingdigital #empreendedorismo
 
 ## 21/12
-Ninguém tá ficando pra trás por falta de ferramenta.
+Quando foi a última vez que tu parou pra pensar de verdade,
 
-Tá ficando pra trás porque parou de pensar.
+sem pedir resposta pra ninguém?
 
 #lowticket #negociodigital #infoproduto #marketingdigital #empreendedorismo
